@@ -1,0 +1,41 @@
+/*
+ * Tailwind entry. This file holds no component styles — only the Tailwind
+ * import and the TIRAZ design tokens (colours, type, easing, motion) that
+ * the utility classes are generated from.
+ */
+@import "tailwindcss";
+
+@theme {
+  /* TIRAZ colour system */
+  --color-noir: #100e0e; /* Warm Noir — base */
+  --color-graphite: #1b1819; /* Graphite — panels */
+  --color-ash: #4a4244; /* Ash — lines, muted text on cream */
+  --color-cream: #f1ebe2; /* Cream — type on dark, light sections */
+  --color-signal: #e8383d; /* Signal Red — limited accent */
+
+  /* Typography */
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-arabic: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+
+  /* Motion */
+  --ease-brand: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --animate-progress: progress 7s linear forwards;
+  --animate-bump: bump 0.5s var(--ease-brand);
+
+  @keyframes progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes bump {
+    40% {
+      transform: scale(1.35);
+    }
+  }
+}
